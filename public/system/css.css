@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+
+/* Set Cairo as the default font family with heavier weights */
+body, html {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 600;
+}
+
+/* Apply heavier font weights to various elements */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+}
+
+.btn {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 600;
+}
+
+.card-header {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+}
+
+.table thead th {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+}
+
+.navbar-brand, .nav-link {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 600;
+}
